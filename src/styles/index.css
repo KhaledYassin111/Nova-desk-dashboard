@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+@import './app.css';
+
+/* Global overflow protection: keep the viewport fixed while allowing wide tables
+   to scroll inside their own container when absolutely necessary. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+}
+
+body {
+  position: relative;
+}
+
+.app-layout,
+.main-panel,
+.page-content,
+.topbar,
+.app-footer,
+.page-transition {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.main-panel {
+  width: calc(100% - 258px);
+}
+
+.page-content {
+  overflow-x: clip;
+}
+
+.stats-grid,
+.dashboard-grid,
+.analytics-charts,
+.settings-layout,
+.customer-summary-grid {
+  min-width: 0;
+}
+
+.panel,
+.stat-card,
+.mini-stat,
+.panel-heading,
+.table-toolbar,
+.table-wrap {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.data-table {
+  max-width: 100%;
+}
+
+img,
+svg,
+canvas,
+video {
+  max-width: 100%;
+}
+
+@media (max-width: 900px) {
+  .main-panel {
+    width: 100%;
+  }
+}
+
+@media (max-width: 680px) {
+  .topbar,
+  .topbar-left,
+  .topbar-actions,
+  .page-header,
+  .table-toolbar,
+  .table-actions {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .topbar {
+    gap: 8px;
+  }
+
+  .topbar-left,
+  .topbar-actions {
+    flex: 0 1 auto;
+  }
+
+  .page-content {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .stats-grid,
+  .dashboard-grid,
+  .analytics-charts,
+  .settings-layout,
+  .customer-summary-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .table-actions {
+    flex-wrap: wrap;
+  }
+
+  .table-search {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .app-footer {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .stats-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .topbar-actions {
+    gap: 2px;
+  }
+
+  .page-content {
+    padding-right: 11px;
+    padding-left: 11px;
+  }
+}

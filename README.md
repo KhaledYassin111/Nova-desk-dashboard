@@ -1,29 +1,40 @@
-# NovaDesk Dashboard Pro
+# NOVA DESK – Admin Dashboard
 
-A responsive React + Vite workspace dashboard with account sign-up/sign-in, editable profile, theme preferences, notifications, and order management.
+NOVA DESK is a modern and responsive dashboard interface built with React and Vite. It provides a clean and organized user interface for displaying and managing dashboard information.
 
-## Run locally
+##  Live Demo
+[View Live Demo](PUT_YOUR_DEPLOYMENT_LINK_HERE)
 
-```bash
-npm install
-npm run dev
-```
+##  Features
+- Modern dashboard interface.
+- Responsive layout.
+- Reusable React components.
+- Organized project structure.
+- Interactive UI elements.
+- Organized data handling.
+- Clean and maintainable code.
 
-Create a production build with `npm run build`.
+##  Technologies Used
+- React.js
+- JavaScript (ES6+)
+- Vite
+- Tailwind CSS
+- HTML5
+- CSS3
 
-## Included functionality
+##  Installation
 
-- Sign up and sign in with an account created in the browser.
-- Edit the active profile name and email from Settings.
-- Create, search, filter, export, update status, and delete orders.
-- Start a new order from the Overview page or the Orders page; the empty state also includes a create-order action.
-- Order activity creates in-app notifications.
-- Light/dark mode and notification preferences persist in localStorage.
-- Light/dark theme tokens apply across the interface, with persistent selection.
-- Collapsible desktop sidebar and slide-in mobile/tablet sidebar with backdrop dismissal.
-- Animated page transitions and popovers that close when clicking outside or pressing Escape.
-- Larger Cairo/system typography and improved spacing for readability.
+1. Clone the repository:
+   `git clone YOUR_REPOSITORY_URL`
 
-## Demo limitations
+2. Navigate to the project folder:
+   `cd nova-v2`
 
-This is a frontend-only portfolio project. Accounts, session, orders, preferences, and notifications are stored in the current browser's `localStorage`. There is no backend, database, real payment processing, email delivery, or cross-device synchronization. Do not use a real password or sensitive personal information in this demo. To make it a production application, connect an API/backend, database, and secure authentication provider.
+3. Install dependencies:
+   `npm install`
+
+4. Run the development server:
+   `npm run dev`
+
+##  Author
+Khaled Yassin

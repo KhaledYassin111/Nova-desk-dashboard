@@ -29,7 +29,9 @@ export function AppProvider({ children }) {
     notify('New order created', `Order for ${order.customer} was added successfully.`);
   };
   const updateProfile = (updates) => setUser((current) => current ? { ...current, ...updates } : current);
-  const value = useMemo(() => ({ theme, setTheme, toggleTheme: () => setTheme(t => t === 'light' ? 'dark' : 'light'), sidebarOpen, setSidebarOpen, sidebarCollapsed, setSidebarCollapsed, notificationsOpen, setNotificationsOpen, profileOpen, setProfileOpen, user, setUser, orders, setOrders, addOrder, notifications, setNotifications, notify, updateProfile }), [theme, sidebarOpen, sidebarCollapsed, notificationsOpen, profileOpen, user, orders, notifications]);
+  const value = useMemo(() => ({ theme, setTheme, toggleTheme: () => setTheme(t => t === 'light' ? 'dark' : 'light'), 
+    sidebarOpen, setSidebarOpen, sidebarCollapsed, setSidebarCollapsed, notificationsOpen, setNotificationsOpen, profileOpen, setProfileOpen, user, setUser, orders, setOrders, addOrder, notifications, setNotifications, notify, updateProfile }),
+   [theme, sidebarOpen, sidebarCollapsed, notificationsOpen, profileOpen, user, orders, notifications]);
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
 }
 export function useAppContext() { const context = useContext(AppContext); if (!context) throw new Error('useAppContext must be used inside AppProvider'); return context; }

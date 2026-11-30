@@ -3,7 +3,7 @@
 NOVA DESK is a modern and responsive dashboard interface built with React and Vite. It provides a clean and organized user interface for displaying and managing dashboard information.
 
 ##  Live Demo
-[View Live Demo](PUT_YOUR_DEPLOYMENT_LINK_HERE)
+https://nova-desk-dashboard.vercel.app/
 
 ##  Features
 - Modern dashboard interface.
